@@ -1,0 +1,11 @@
+{
+  "id": "ithowifi",
+  "name": "ithoWifi",
+  "version": "0.1.2-rc.1",
+  "aliases": ["Itho", "Itho Daalderop", "HRU 200", "NRG.Watch", "KWL"],
+  "summary": "Die Itho HRU 200 überwachen und steuern.",
+  "description": "Luftwege und Messwerte im Überblick, gemeinsamer Trend mit CSV-Export, Stoßlüftung, Kalender und einstellbare Feuchteregelung. Vorabversion für die HRU 200 ECO E RFT mit WLAN-Platine von NRG.Watch.",
+  "download": {"label": "Vorabversion 0.1.2-rc.1", "url": "https://github.com/ehive-dev/ithoWifi-releases/releases/tag/v0.1.2-rc.1"},
+  "links": [{"label": "Einrichtung", "url": "https://github.com/ehive-dev/ithoWifi-releases#einrichtung"}],
+  "uninstall": {"kind": "apt", "pkg": "ithowifi", "label": "Deinstallieren"}
+}
