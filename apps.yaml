@@ -1,6 +1,6 @@
 - id: ithowifi
   name: ithoWifi
-  version: "0.1.2-rc.1"
+  version: "0.1.2-rc.3"
   rubric: Tools
   vendor: ehive-dev
   url: http://127.0.0.1:3039
